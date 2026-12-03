@@ -128,7 +128,16 @@ proposal.
 </details>
 <details>
 <summary class="section-heading">Final Project (30%)</summary>
-Presentations will be held in the last week of class and projects will be due 12/16. Details to come.
+The final project consists of an executed analysis notebook (20%) and a results presentation (10%).
+<ul>
+  <li><strong>Presentation slides due:</strong> Wednesday, December 9 at 11:59 p.m., through ELMS.</li>
+  <li><strong>Presentations:</strong> Thursday, December 10. Each student has eight minutes: five to six minutes presenting, followed by two to three minutes for questions.</li>
+  <li><strong>Final notebook due:</strong> Wednesday, December 16 at 11:59 p.m. Submit one executed <code>.ipynb</code> notebook through ELMS.</li>
+</ul>
+<p>
+  <a href="https://umd.instructure.com/courses/1407296/pages/final-project-presentation-guide">Presentation Guide</a> &middot;
+  <a href="https://umd.instructure.com/courses/1407296/pages/final-project-final-notebook-submission-guide">Final Notebook Submission Guide</a>
+</p>
 </details>
 
 ## Weekly Schedule
@@ -174,7 +183,6 @@ Resources:
 ### Week 4: From Question to Steps (9/22, 9/24)
 - Notebook: [Functions](https://github.com/zjelveh/zjelveh.github.io/blob/master/files/ccjs418e_fall2026/3_functions.ipynb)
 - Final Project: [Choosing a Dataset](https://umd.instructure.com/courses/1407296/pages/final-project-choosing-a-dataset)
-- Final Project: [Crime Data Analysis Ideas](https://umd.instructure.com/courses/1407296/pages/final-project-crime-data-analysis-ideas)
 - Final Project: [Proposal Guidelines](https://umd.instructure.com/courses/1407296/pages/final-project-proposal-guide)
 
 Required Reading:
@@ -319,20 +327,28 @@ In class, revisit an earlier course reading and identify how an additional compa
 ### Week 14: Interpreting Results (12/1, 12/3)
 
 - Interpret patterns in tables and charts, describe the size of differences, and connect findings to the research question.
-- Notebook: Interpreting Results (coming soon).
+- **12/3:** Yankees/noise results demonstration: explain the comparisons, present the findings, and connect them to an answer.
+- Slides: [Yankees Noise Analysis Demonstration](/files/ccjs418e_fall2026/Yankees_Noise_Analysis_Presentation.pptx)
+- The demonstration includes more analysis than students need for their projects. Use it as a model for explaining a main finding and a connected follow-up.
 
 ---
 
-### Week 15: **FINAL PRESENTATIONS** (12/8, 12/10)
+### Week 15: Project Check-ins and Final Presentations (12/8, 12/10)
 
-**Final Project Presentations Due: 12/7 11:59pm**
+- **12/8:** One-on-one progress check-ins. Come prepared to show your current notebook and discuss questions you would like help with.
+- **12/10:** Final presentations. Each student has eight minutes: five to six minutes presenting, followed by two to three minutes for questions.
+- [Presentation Guide on ELMS](https://umd.instructure.com/courses/1407296/pages/final-project-presentation-guide)
+
+**Presentation Slides Due: 12/9 11:59pm** (Wednesday; submit through ELMS)
 {: style="color: red"}
 
 ---
 
-### Final Project Submission (12/16)
+### Final Analysis Notebook Submission (12/16)
 
-**Final Project Due: 12/16 11:59pm**
+Submit one executed **`.ipynb` notebook** through ELMS. See the [Final Notebook Submission Guide](https://umd.instructure.com/courses/1407296/pages/final-project-final-notebook-submission-guide).
+
+**Final Analysis Notebook Due: 12/16 11:59pm**
 {: style="color: red"}
 
 ---
