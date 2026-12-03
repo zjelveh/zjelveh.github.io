@@ -328,6 +328,7 @@ In class, revisit an earlier course reading and identify how an additional compa
 
 - Interpret patterns in tables and charts, describe the size of differences, and connect findings to the research question.
 - **12/3:** Yankees/noise results demonstration: explain the comparisons, present the findings, and connect them to an answer.
+- Slides: [Yankees Noise Analysis Demonstration](/files/ccjs418e_fall2026/Yankees_Noise_Analysis_Presentation.pptx)
 - The demonstration includes more analysis than students need for their projects. Use it as a model for explaining a main finding and a connected follow-up.
 
 ---
